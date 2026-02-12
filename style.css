@@ -1,0 +1,45 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #dbd8bd;
+    display: flex;
+    justify-content: center;
+    padding: 50px;
+}
+
+
+.persona-card {
+    background: rgb(142, 163, 114);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    max-width: 600px;
+    text-align: center;
+}
+
+
+img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%; /* Makes image circular */
+    object-fit: cover; /* Prevents image stretching */
+}
+
+
+.details {
+    display: flex;
+    justify-content: space-between;
+    text-align: left;
+    margin-top: 20px;
+}
+
+
+.column {
+    width: 45%;
+}
+
+
+/* Add your own colors below based on your Vibe! */
+h1 { color: #000000; }
+h3 { color: #000000; border-bottom: 2px solid #ddd; }
+p {color: #ffffff;}
+li {color: #ffffff;}
